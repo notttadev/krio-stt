@@ -1,0 +1,23 @@
+{
+  "name": "krio-stt",
+  "version": "1.0.0",
+  "description": "Speech-to-text for Krio and other African languages — powered by Whisper large-v3 via Hugging Face",
+  "main": "src/index.js",
+  "keywords": ["speech-to-text", "stt", "krio", "whisper", "huggingface", "africa", "sierra-leone", "transcribe", "voice"],
+  "author": "notttadev",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "scripts": {
+    "test": "node examples/buffer.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/notttadev/krio-stt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/notttadev/krio-stt/issues"
+  },
+  "homepage": "https://github.com/notttadev/krio-stt#readme"
+}
